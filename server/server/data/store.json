@@ -1,0 +1,92 @@
+{
+  "users": [
+    {
+      "name": "Ava Admin",
+      "email": "admin@acme.com",
+      "password": "$2a$10$yTfrn8QaHTF/iw5S30oxeuqjbUEq4ATxmyKkmyogZes8prNEerNya",
+      "role": "admin",
+      "organization": "Acme Towers",
+      "phone": "+15550000001",
+      "_id": "9403d3fc-77b5-429f-a5fb-b544be606f71",
+      "createdAt": "2026-06-19T12:41:30.718Z",
+      "updatedAt": "2026-06-19T12:41:30.719Z"
+    },
+    {
+      "name": "Sam Security",
+      "email": "security@acme.com",
+      "password": "$2a$10$5puXumv8B/FQXCxksxSMz.uRSqRd2faoOrOFFyRgZktauBS2QR1Yy",
+      "role": "security",
+      "organization": "Acme Towers",
+      "phone": "+15550000002",
+      "_id": "5e028d4b-1e4e-4769-b43c-f7967f48c920",
+      "createdAt": "2026-06-19T12:41:30.805Z",
+      "updatedAt": "2026-06-19T12:41:30.805Z"
+    },
+    {
+      "name": "Eli Employee",
+      "email": "employee@acme.com",
+      "password": "$2a$10$cyznLg3cdr0aozM9SiaRS.V4mYUEVo7M7B8cmmsVBk2XC0k9ss.KS",
+      "role": "employee",
+      "organization": "Acme Towers",
+      "phone": "+15550000003",
+      "_id": "1f078fb8-6ee2-4f8d-843b-c6cea77ab342",
+      "createdAt": "2026-06-19T12:41:30.884Z",
+      "updatedAt": "2026-06-19T12:41:30.884Z"
+    }
+  ],
+  "visitors": [
+    {
+      "fullName": "Jordan Visitor",
+      "email": "jordan@example.com",
+      "phone": "+15550000004",
+      "company": "Northwind Labs",
+      "purpose": "Project review",
+      "photoUrl": "",
+      "createdBy": "9403d3fc-77b5-429f-a5fb-b544be606f71",
+      "_id": "ec952d38-5bf2-4b5d-ad0c-ccdc4043d49f",
+      "createdAt": "2026-06-19T12:41:30.964Z",
+      "updatedAt": "2026-06-19T12:41:30.964Z"
+    }
+  ],
+  "appointments": [
+    {
+      "visitor": "ec952d38-5bf2-4b5d-ad0c-ccdc4043d49f",
+      "host": "1f078fb8-6ee2-4f8d-843b-c6cea77ab342",
+      "organization": "Acme Towers",
+      "scheduledAt": "2026-06-19T14:41:30.965Z",
+      "status": "approved",
+      "note": "Bring ID badge",
+      "approvedBy": "9403d3fc-77b5-429f-a5fb-b544be606f71",
+      "_id": "e7f9d0c9-6078-4c30-9654-5b2c283eaaca",
+      "createdAt": "2026-06-19T12:41:30.965Z",
+      "updatedAt": "2026-06-19T12:41:30.965Z"
+    }
+  ],
+  "passes": [
+    {
+      "visitor": "ec952d38-5bf2-4b5d-ad0c-ccdc4043d49f",
+      "appointment": "e7f9d0c9-6078-4c30-9654-5b2c283eaaca",
+      "passCode": "VP-MQKX421J-OPC36J",
+      "qrPayload": "{\"passCode\":\"VP-MQKX421J-OPC36J\",\"visitorId\":\"ec952d38-5bf2-4b5d-ad0c-ccdc4043d49f\"}",
+      "issuedBy": "5e028d4b-1e4e-4769-b43c-f7967f48c920",
+      "validUntil": "2026-06-19T20:41:30.967Z",
+      "_id": "a977773d-a522-4764-a4f3-793e8bf1571b",
+      "createdAt": "2026-06-19T12:41:30.967Z",
+      "updatedAt": "2026-06-19T12:41:31.060Z",
+      "pdfPath": "/uploads/passes/vp-mqkx421j-opc36j.pdf"
+    }
+  ],
+  "checkLogs": [
+    {
+      "pass": "a977773d-a522-4764-a4f3-793e8bf1571b",
+      "visitor": "ec952d38-5bf2-4b5d-ad0c-ccdc4043d49f",
+      "operator": "5e028d4b-1e4e-4769-b43c-f7967f48c920",
+      "action": "checkin",
+      "location": "Lobby Gate",
+      "scanData": "{\"passCode\":\"VP-MQKX421J-OPC36J\",\"visitorId\":\"ec952d38-5bf2-4b5d-ad0c-ccdc4043d49f\"}",
+      "_id": "f4c9bec7-10e9-4963-bd00-edcf86d1fed1",
+      "createdAt": "2026-06-19T12:41:31.060Z",
+      "updatedAt": "2026-06-19T12:41:31.060Z"
+    }
+  ]
+}
